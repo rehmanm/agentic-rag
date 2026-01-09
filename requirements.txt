@@ -1,0 +1,10 @@
+langchain
+langchain-google-genai
+langchain-community
+pypdf
+python-dotenv
+langchain-core
+langgraph
+langgraph-cli
+langgraph-cli[inmem]
+langgraph-api
